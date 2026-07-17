@@ -1,0 +1,24 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "paths": {
+      "@kaamwala/shared-types": [
+        "../../packages/shared-types/src",
+        "../../packages/shared-types/dist"
+      ],
+      "@kaamwala/shared-types/service-interfaces": [
+        "../../packages/shared-types/src/service-interfaces",
+        "../../packages/shared-types/dist/service-interfaces"
+      ],
+      "@kaamwala/shared-constants": [
+        "../../packages/shared-constants/src",
+        "../../packages/shared-constants/dist"
+      ]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "test", "**/*spec.ts"]
+}

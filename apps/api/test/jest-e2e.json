@@ -1,0 +1,14 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "rootDir": "../",
+  "testEnvironment": "node",
+  "testRegex": ".e2e-spec.ts$",
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  },
+  "moduleNameMapper": {
+    "@kaamwala/shared-types": "<rootDir>/../../packages/shared-types/src",
+    "@kaamwala/shared-types/service-interfaces": "<rootDir>/../../packages/shared-types/src/service-interfaces",
+    "@kaamwala/shared-constants": "<rootDir>/../../packages/shared-constants/src"
+  }
+}

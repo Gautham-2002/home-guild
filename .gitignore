@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Environment files — NEVER commit real secrets
+.env
+.env.local
+.env.production
+*.env.local
+
+# TypeScript
+*.js.map
+*.d.ts.map
+
+# Test
+coverage/
+.nyc_output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Turborepo
+.turbo/
+
+# Logs
+*.log
+logs/
+
+# OpenAPI spec (auto-generated on dev start — do NOT commit until reviewed)
+openapi.yaml
+
+# pnpm-lock.yaml IS committed — do not add it here

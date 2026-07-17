@@ -1,0 +1,17 @@
+{
+  "name": "admin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "KaamWala Admin Next.js panel — PE1 builds this in Week 12-13",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "echo 'admin: no source yet, skipping lint'",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@kaamwala/shared-types": "workspace:*",
+    "@kaamwala/shared-constants": "workspace:*"
+  }
+}

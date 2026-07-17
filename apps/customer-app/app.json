@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "KaamWala",
+    "slug": "kaamwala-customer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "kaamwala",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2563EB"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.kaamwala.customer",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "KaamWala needs your location to find workers near you.",
+        "NSCameraUsageDescription": "KaamWala needs camera access to take photos of your problem.",
+        "NSPhotoLibraryUsageDescription": "KaamWala needs photo library access to attach photos to your job."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2563EB"
+      },
+      "package": "com.kaamwala.customer",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ],
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "KaamWala needs your location to find workers near you."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "KaamWala needs access to your photos to attach them to jobs.",
+          "cameraPermission": "KaamWala needs camera access to take photos."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

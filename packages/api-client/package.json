@@ -1,0 +1,35 @@
+{
+  "name": "@kaamwala/api-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "KaamWala shared Axios client, MMKV storage, and React Query hooks — owned by PE3",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src/ --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "@kaamwala/shared-types": "workspace:*",
+    "@kaamwala/shared-constants": "workspace:*"
+  },
+  "peerDependencies": {
+    "@tanstack/react-query": ">=5.0.0",
+    "axios": ">=1.6.0",
+    "expo-router": ">=4.0.0",
+    "react": ">=18.3.0",
+    "react-native": ">=0.76.0",
+    "react-native-mmkv": ">=3.0.0",
+    "socket.io-client": ">=4.0.0",
+    "zustand": ">=5.0.0"
+  },
+  "devDependencies": {
+    "@kaamwala/eslint-config": "workspace:*",
+    "@types/node": "^22.15.21",
+    "@types/react": "^18.3.0",
+    "eslint": "^8.57.0",
+    "socket.io-client": "^4.8.1",
+    "typescript": "^5.4.0",
+    "zustand": "^5.0.1"
+  }
+}
